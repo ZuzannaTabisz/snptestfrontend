@@ -1,58 +1,49 @@
 # snp-app
 
-## Włączenie aplikacji
+## Starting the application
 
 ```
 docker-compose up --build
-
 ```
 
-## Włączenie aplikacji z zapisywaiem logów
+## Starting the application with log saving
 
 ```
 docker-compose up --build 2>&1 | tee build_log.txt
-
 ```
 
-
-## Baza danych
+## Database
 
 ```
 http://localhost:8081
-
 ```
 
 ## Backend
 
 ```
 http://localhost:8080
-
 ```
 
-### Test polaczenia z baza danych
+### Database connection test
 
 ```
-http://127.0.0.1:8080/test-db
-
+[http://127.0.0.1:8080/test-db](http://127.0.0.1:8080/test-db)
 ```
 
-### Test dodania wiersza (zamiast get powinno sie uzywac post ale jeszcze nie ma frontendu)
+### Test adding a row (POST should be used instead of GET, but there is no frontend yet)
 
 ```
-http://localhost:8080/add-analysis-result?normalSequence=AGTC&wildSequence=TGCA&result=positive%22
-
+[http://127.0.0.1:8080/add-analysis-result?normalSequence=AGTC&wildSequence=TGCA&result=positive%22](http://127.0.0.1:8080/add-analysis-result?normalSequence=AGTC&wildSequence=TGCA&result=positive%22)
 ```
 
-### Test wyswietlania elementow z bazy danych
+### Test displaying items from the database
 
 ```
-http://localhost:8080/analysis-results
-
+[http://127.0.0.1:8080/analysis-results](http://127.0.0.1:8080/analysis-results)
 ```
 
 ## Frontend
 
 ```
 http://localhost:3000
-
 ```
